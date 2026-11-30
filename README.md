@@ -1,16 +1,21 @@
 # Ring Buckle: Rotate Unlock — legal pages
 
-Live site: **https://daymonth.github.io/ring-buckle-legal/**
+Live site: **https://ringbuckle.netlify.app/legal/**
 
 These are the targets of the in-app legal links, of the App Store Connect **Privacy Policy URL**
-field, and of the Google Play **Privacy Policy** field.
+field, and of the Google Play **Privacy Policy** field. The game app opens them from
+`scripts/ui/home_screen.gd` (`POLICY_PRIVACY` / `POLICY_TERMS`).
 
 | Page | URL | File |
 | --- | --- | --- |
-| Landing | `/` | `index.html` |
-| Privacy Policy | `/privacy-policy.html` | `privacy-policy.html` |
-| Terms of Service | `/terms-of-service.html` | `terms-of-service.html` |
-| Support | `/support.html` | `support.html` |
+| Privacy Policy | `https://ringbuckle.netlify.app/legal/privacy-policy.html` | `privacy-policy.html` |
+| Terms of Service | `https://ringbuckle.netlify.app/legal/terms-of-service.html` | `terms-of-service.html` |
+| Support | `https://ringbuckle.netlify.app/legal/support.html` | `support.html` |
+| Landing (GitHub Pages only) | `/` | `index.html` |
+
+A mirror of these files is still published from this repo at
+`https://daymonth.github.io/ring-buckle-legal/`. Netlify is the URL of record — update both when the
+text changes, or remove Pages once the Netlify site has a stable custom domain.
 
 ## App facts these pages are written against
 
