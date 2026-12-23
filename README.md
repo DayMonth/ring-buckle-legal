@@ -20,10 +20,13 @@ text changes, or remove Pages once the Netlify site has a stable custom domain.
 ## App facts these pages are written against
 
 - Bundle ID / package: `com.ring.rotategodot`
-- Platforms: iOS, Android (Godot 4.7, GL Compatibility)
-- Offline single-player; no accounts, no login, no ads, no in-app purchases, no attribution SDK
-- One third-party SDK: **GameAnalytics** (anonymous gameplay analytics only) — disclosed in
-  section 3 of the Privacy Policy
+- Platforms: iOS, Android (Godot 4.8, GL Compatibility)
+- Single-player, playable offline; no accounts, no login, no in-app purchases
+- Free to play, supported by ads: **AppLovin MAX** with its mediation networks (AdMob, Meta
+  Audience Network, Unity Ads, ironSource, Vungle, Mintegral, Chartboost, InMobi, Fyber, BIGO Ads,
+  Pangle) and **AppsFlyer** install attribution — disclosed in section 7 of the Privacy Policy;
+  IDFA is used only with ATT permission
+- **GameAnalytics** (anonymous gameplay analytics) — disclosed in section 3 of the Privacy Policy
 - Local save only (`user://` on device): progress, skins, acorns/props, streak, nickname + preset
   avatar, sound/music/haptics preferences
 
